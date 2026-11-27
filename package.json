@@ -1,0 +1,18 @@
+{
+  "name": "mastra-repros",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "1": "node 1-retry-ignores-isretryable.mjs",
+    "2": "node 2-recall-cannot-page-tool-result.mjs",
+    "3": "node 3-tool-search-ignores-active-tools.mjs",
+    "4": "node 4-tool-search-camelcase.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/gateway": "4.0.156",
+    "@mastra/core": "1.86.0",
+    "@mastra/memory": "1.41.3",
+    "ai": "7.0.183",
+    "zod": "4.6.7"
+  }
+}
